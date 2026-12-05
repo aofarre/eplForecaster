@@ -2,7 +2,7 @@
   "season": "2026/27",
   "matchday": 13.0,
   "blend_label": "Matchday 13 \u2014 38% current season + 62% prior",
-  "updated_at": "2026-12-04T23:55:05Z",
+  "updated_at": "2026-12-05T02:04:23Z",
   "teams": [
     {
       "team": "Arsenal",
@@ -15,9 +15,9 @@
       "gd": 10,
       "points": 30,
       "rank_p10": 1,
-      "rank_p90": 2,
-      "p_title": 71.7,
-      "p_top4": 98.5,
+      "rank_p90": 3,
+      "p_title": 72.1,
+      "p_top4": 98.7,
       "p_top6": 99.8,
       "p_relegation": 0.0,
       "proj_rank": 1
@@ -33,10 +33,10 @@
       "gd": 10,
       "points": 26,
       "rank_p10": 1,
-      "rank_p90": 6,
-      "p_title": 14.2,
-      "p_top4": 81.3,
-      "p_top6": 94.8,
+      "rank_p90": 5,
+      "p_title": 13.9,
+      "p_top4": 82.3,
+      "p_top6": 95.4,
       "p_relegation": 0.0,
       "proj_rank": 2
     },
@@ -52,9 +52,9 @@
       "points": 25,
       "rank_p10": 2,
       "rank_p90": 7,
-      "p_title": 6.2,
-      "p_top4": 66.7,
-      "p_top6": 88.2,
+      "p_title": 6.6,
+      "p_top4": 66.2,
+      "p_top6": 88.7,
       "p_relegation": 0.0,
       "proj_rank": 3
     },
@@ -70,9 +70,9 @@
       "points": 23,
       "rank_p10": 2,
       "rank_p90": 7,
-      "p_title": 4.4,
-      "p_top4": 59.0,
-      "p_top6": 84.9,
+      "p_title": 4.3,
+      "p_top4": 58.3,
+      "p_top6": 84.4,
       "p_relegation": 0.0,
       "proj_rank": 4
     },
@@ -88,9 +88,9 @@
       "points": 21,
       "rank_p10": 2,
       "rank_p90": 9,
-      "p_title": 2.2,
-      "p_top4": 41.9,
-      "p_top6": 72.9,
+      "p_title": 2.0,
+      "p_top4": 41.8,
+      "p_top6": 72.8,
       "p_relegation": 0.0,
       "proj_rank": 5
     },
@@ -106,9 +106,9 @@
       "points": 22,
       "rank_p10": 3,
       "rank_p90": 10,
-      "p_title": 0.9,
-      "p_top4": 23.1,
-      "p_top6": 54.6,
+      "p_title": 0.8,
+      "p_top4": 23.8,
+      "p_top6": 55.3,
       "p_relegation": 0.0,
       "proj_rank": 6
     },
@@ -124,9 +124,9 @@
       "points": 20,
       "rank_p10": 4,
       "rank_p90": 11,
-      "p_title": 0.3,
-      "p_top4": 13.4,
-      "p_top6": 39.2,
+      "p_title": 0.2,
+      "p_top4": 13.9,
+      "p_top6": 39.5,
       "p_relegation": 0.1,
       "proj_rank": 7
     },
@@ -140,11 +140,11 @@
       "ga": 24,
       "gd": 0,
       "points": 19,
-      "rank_p10": 5,
+      "rank_p10": 6,
       "rank_p90": 14,
       "p_title": 0.1,
-      "p_top4": 5.2,
-      "p_top6": 18.3,
+      "p_top4": 4.4,
+      "p_top6": 17.0,
       "p_relegation": 0.8,
       "proj_rank": 8
     },
@@ -159,10 +159,10 @@
       "gd": 3,
       "points": 18,
       "rank_p10": 6,
-      "rank_p90": 15,
+      "rank_p90": 14,
       "p_title": 0.0,
-      "p_top4": 3.0,
-      "p_top6": 12.0,
+      "p_top4": 3.1,
+      "p_top6": 12.1,
       "p_relegation": 1.0,
       "proj_rank": 9
     },
@@ -180,8 +180,8 @@
       "rank_p90": 15,
       "p_title": 0.0,
       "p_top4": 2.5,
-      "p_top6": 10.6,
-      "p_relegation": 1.6,
+      "p_top6": 10.4,
+      "p_relegation": 1.7,
       "proj_rank": 10
     },
     {
@@ -197,9 +197,9 @@
       "rank_p10": 7,
       "rank_p90": 15,
       "p_title": 0.0,
-      "p_top4": 2.4,
-      "p_top6": 9.5,
-      "p_relegation": 1.4,
+      "p_top4": 2.1,
+      "p_top6": 9.4,
+      "p_relegation": 1.5,
       "proj_rank": 11
     },
     {
@@ -215,9 +215,9 @@
       "rank_p10": 7,
       "rank_p90": 15,
       "p_title": 0.0,
-      "p_top4": 2.0,
-      "p_top6": 9.4,
-      "p_relegation": 2.1,
+      "p_top4": 2.1,
+      "p_top6": 9.8,
+      "p_relegation": 1.8,
       "proj_rank": 12
     },
     {
@@ -234,8 +234,8 @@
       "rank_p90": 17,
       "p_title": 0.0,
       "p_top4": 0.3,
-      "p_top6": 2.1,
-      "p_relegation": 8.2,
+      "p_top6": 1.9,
+      "p_relegation": 8.3,
       "proj_rank": 13
     },
     {
@@ -251,9 +251,9 @@
       "rank_p10": 9,
       "rank_p90": 17,
       "p_title": 0.0,
-      "p_top4": 0.3,
-      "p_top6": 1.9,
-      "p_relegation": 8.1,
+      "p_top4": 0.4,
+      "p_top6": 2.1,
+      "p_relegation": 8.5,
       "proj_rank": 14
     },
     {
@@ -269,9 +269,9 @@
       "rank_p10": 10,
       "rank_p90": 18,
       "p_title": 0.0,
-      "p_top4": 0.2,
-      "p_top6": 1.2,
-      "p_relegation": 15.5,
+      "p_top4": 0.1,
+      "p_top6": 1.0,
+      "p_relegation": 16.9,
       "proj_rank": 15
     },
     {
@@ -289,7 +289,7 @@
       "p_title": 0.0,
       "p_top4": 0.0,
       "p_top6": 0.2,
-      "p_relegation": 29.2,
+      "p_relegation": 29.5,
       "proj_rank": 16
     },
     {
@@ -305,9 +305,9 @@
       "rank_p10": 12,
       "rank_p90": 19,
       "p_title": 0.0,
-      "p_top4": 0.0,
+      "p_top4": 0.1,
       "p_top6": 0.2,
-      "p_relegation": 32.6,
+      "p_relegation": 31.9,
       "proj_rank": 17
     },
     {
@@ -320,12 +320,12 @@
       "ga": 29,
       "gd": -14,
       "points": 8,
-      "rank_p10": 14,
+      "rank_p10": 13,
       "rank_p90": 20,
       "p_title": 0.0,
       "p_top4": 0.0,
       "p_top6": 0.1,
-      "p_relegation": 49.9,
+      "p_relegation": 49.4,
       "proj_rank": 18
     },
     {
@@ -343,7 +343,7 @@
       "p_title": 0.0,
       "p_top4": 0.0,
       "p_top6": 0.0,
-      "p_relegation": 64.9,
+      "p_relegation": 65.4,
       "proj_rank": 19
     },
     {
@@ -361,7 +361,7 @@
       "p_title": 0.0,
       "p_top4": 0.0,
       "p_top6": 0.0,
-      "p_relegation": 84.7,
+      "p_relegation": 83.2,
       "proj_rank": 20
     }
   ]

@@ -2,7 +2,7 @@
   "season": "2026/27",
   "matchday": 14.0,
   "blend_label": "Matchday 14 \u2014 40% current season + 60% prior",
-  "updated_at": "2026-12-12T08:46:03Z",
+  "updated_at": "2026-12-12T10:18:53Z",
   "teams": [
     {
       "team": "Arsenal",
@@ -16,8 +16,8 @@
       "points": 31,
       "rank_p10": 1,
       "rank_p90": 2,
-      "p_title": 74.2,
-      "p_top4": 99.0,
+      "p_title": 73.4,
+      "p_top4": 98.6,
       "p_top6": 99.9,
       "p_relegation": 0.0,
       "proj_rank": 1
@@ -34,9 +34,9 @@
       "points": 27,
       "rank_p10": 1,
       "rank_p90": 5,
-      "p_title": 15.9,
-      "p_top4": 85.4,
-      "p_top6": 95.4,
+      "p_title": 16.7,
+      "p_top4": 85.0,
+      "p_top6": 96.1,
       "p_relegation": 0.0,
       "proj_rank": 2
     },
@@ -51,10 +51,10 @@
       "gd": 16,
       "points": 24,
       "rank_p10": 2,
-      "rank_p90": 8,
-      "p_title": 4.0,
-      "p_top4": 59.6,
-      "p_top6": 82.8,
+      "rank_p90": 7,
+      "p_title": 4.3,
+      "p_top4": 59.0,
+      "p_top6": 83.3,
       "p_relegation": 0.0,
       "proj_rank": 3
     },
@@ -70,9 +70,9 @@
       "points": 25,
       "rank_p10": 2,
       "rank_p90": 9,
-      "p_title": 2.5,
-      "p_top4": 46.2,
-      "p_top6": 73.7,
+      "p_title": 2.4,
+      "p_top4": 45.6,
+      "p_top6": 72.9,
       "p_relegation": 0.0,
       "proj_rank": 4
     },
@@ -88,9 +88,9 @@
       "points": 22,
       "rank_p10": 2,
       "rank_p90": 9,
-      "p_title": 2.0,
-      "p_top4": 42.3,
-      "p_top6": 70.7,
+      "p_title": 1.9,
+      "p_top4": 43.1,
+      "p_top6": 71.3,
       "p_relegation": 0.0,
       "proj_rank": 5
     },
@@ -106,9 +106,9 @@
       "points": 23,
       "rank_p10": 3,
       "rank_p90": 11,
-      "p_title": 0.4,
-      "p_top4": 20.9,
-      "p_top6": 47.2,
+      "p_title": 0.5,
+      "p_top4": 21.9,
+      "p_top6": 47.6,
       "p_relegation": 0.1,
       "proj_rank": 6
     },
@@ -125,9 +125,9 @@
       "rank_p10": 4,
       "rank_p90": 11,
       "p_title": 0.4,
-      "p_top4": 16.8,
-      "p_top6": 40.0,
-      "p_relegation": 0.1,
+      "p_top4": 16.2,
+      "p_top6": 39.4,
+      "p_relegation": 0.2,
       "proj_rank": 7
     },
     {
@@ -142,10 +142,10 @@
       "points": 22,
       "rank_p10": 4,
       "rank_p90": 12,
-      "p_title": 0.2,
-      "p_top4": 12.9,
-      "p_top6": 34.5,
-      "p_relegation": 0.1,
+      "p_title": 0.3,
+      "p_top4": 13.9,
+      "p_top6": 35.3,
+      "p_relegation": 0.2,
       "proj_rank": 8
     },
     {
@@ -160,10 +160,10 @@
       "points": 21,
       "rank_p10": 4,
       "rank_p90": 12,
-      "p_title": 0.3,
-      "p_top4": 10.8,
-      "p_top6": 29.4,
-      "p_relegation": 0.3,
+      "p_title": 0.1,
+      "p_top4": 10.7,
+      "p_top6": 28.6,
+      "p_relegation": 0.2,
       "proj_rank": 9
     },
     {
@@ -180,8 +180,8 @@
       "rank_p90": 14,
       "p_title": 0.0,
       "p_top4": 3.1,
-      "p_top6": 11.8,
-      "p_relegation": 1.1,
+      "p_top6": 11.3,
+      "p_relegation": 1.3,
       "proj_rank": 10
     },
     {
@@ -197,9 +197,9 @@
       "rank_p10": 7,
       "rank_p90": 16,
       "p_title": 0.0,
-      "p_top4": 1.4,
-      "p_top6": 5.8,
-      "p_relegation": 3.5,
+      "p_top4": 1.2,
+      "p_top6": 5.7,
+      "p_relegation": 3.6,
       "proj_rank": 11
     },
     {
@@ -215,9 +215,9 @@
       "rank_p10": 8,
       "rank_p90": 16,
       "p_title": 0.0,
-      "p_top4": 0.8,
-      "p_top6": 3.6,
-      "p_relegation": 5.1,
+      "p_top4": 0.9,
+      "p_top6": 3.8,
+      "p_relegation": 5.2,
       "proj_rank": 12
     },
     {
@@ -234,8 +234,8 @@
       "rank_p90": 17,
       "p_title": 0.0,
       "p_top4": 0.4,
-      "p_top6": 2.2,
-      "p_relegation": 8.3,
+      "p_top6": 2.1,
+      "p_relegation": 8.5,
       "proj_rank": 13
     },
     {
@@ -252,8 +252,8 @@
       "rank_p90": 18,
       "p_title": 0.0,
       "p_top4": 0.2,
-      "p_top6": 1.8,
-      "p_relegation": 10.1,
+      "p_top6": 1.5,
+      "p_relegation": 10.7,
       "proj_rank": 14
     },
     {
@@ -270,8 +270,8 @@
       "rank_p90": 19,
       "p_title": 0.0,
       "p_top4": 0.1,
-      "p_top6": 0.4,
-      "p_relegation": 28.2,
+      "p_top6": 0.3,
+      "p_relegation": 27.9,
       "proj_rank": 15
     },
     {
@@ -288,9 +288,27 @@
       "rank_p90": 19,
       "p_title": 0.0,
       "p_top4": 0.0,
-      "p_top6": 0.3,
-      "p_relegation": 32.5,
+      "p_top6": 0.4,
+      "p_relegation": 31.6,
       "proj_rank": 16
+    },
+    {
+      "team": "Man United",
+      "played": 14,
+      "won": 2,
+      "drawn": 5,
+      "lost": 7,
+      "gf": 18,
+      "ga": 30,
+      "gd": -12,
+      "points": 11,
+      "rank_p10": 12,
+      "rank_p90": 20,
+      "p_title": 0.0,
+      "p_top4": 0.0,
+      "p_top6": 0.2,
+      "p_relegation": 40.0,
+      "proj_rank": 17
     },
     {
       "team": "Ipswich Town",
@@ -307,25 +325,7 @@
       "p_title": 0.0,
       "p_top4": 0.0,
       "p_top6": 0.2,
-      "p_relegation": 41.2,
-      "proj_rank": 17
-    },
-    {
-      "team": "Man United",
-      "played": 14,
-      "won": 2,
-      "drawn": 5,
-      "lost": 7,
-      "gf": 18,
-      "ga": 30,
-      "gd": -12,
-      "points": 11,
-      "rank_p10": 13,
-      "rank_p90": 20,
-      "p_title": 0.0,
-      "p_top4": 0.0,
-      "p_top6": 0.2,
-      "p_relegation": 41.4,
+      "p_relegation": 41.6,
       "proj_rank": 18
     },
     {
@@ -343,7 +343,7 @@
       "p_title": 0.0,
       "p_top4": 0.0,
       "p_top6": 0.1,
-      "p_relegation": 47.5,
+      "p_relegation": 48.1,
       "proj_rank": 19
     },
     {
@@ -361,7 +361,7 @@
       "p_title": 0.0,
       "p_top4": 0.0,
       "p_top6": 0.0,
-      "p_relegation": 80.5,
+      "p_relegation": 80.8,
       "proj_rank": 20
     }
   ]

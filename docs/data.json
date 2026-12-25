@@ -2,7 +2,7 @@
   "season": "2026/27",
   "matchday": 16.0,
   "blend_label": "Matchday 16 \u2014 44% current season + 56% prior",
-  "updated_at": "2026-12-25T20:14:33Z",
+  "updated_at": "2026-12-25T21:57:22Z",
   "teams": [
     {
       "team": "Arsenal",
@@ -17,8 +17,8 @@
       "rank_p10": 1,
       "rank_p90": 2,
       "p_title": 81.1,
-      "p_top4": 99.6,
-      "p_top6": 99.9,
+      "p_top4": 99.5,
+      "p_top6": 100.0,
       "p_relegation": 0.0,
       "proj_rank": 1
     },
@@ -33,10 +33,10 @@
       "gd": 11,
       "points": 31,
       "rank_p10": 2,
-      "rank_p90": 6,
-      "p_title": 9.7,
-      "p_top4": 82.0,
-      "p_top6": 94.6,
+      "rank_p90": 5,
+      "p_title": 9.4,
+      "p_top4": 82.5,
+      "p_top6": 94.5,
       "p_relegation": 0.0,
       "proj_rank": 2
     },
@@ -52,9 +52,9 @@
       "points": 30,
       "rank_p10": 2,
       "rank_p90": 6,
-      "p_title": 6.4,
-      "p_top4": 76.9,
-      "p_top6": 92.4,
+      "p_title": 6.5,
+      "p_top4": 76.1,
+      "p_top6": 92.2,
       "p_relegation": 0.0,
       "proj_rank": 3
     },
@@ -71,8 +71,8 @@
       "rank_p10": 2,
       "rank_p90": 9,
       "p_title": 1.4,
-      "p_top4": 45.5,
-      "p_top6": 73.9,
+      "p_top4": 46.3,
+      "p_top6": 74.4,
       "p_relegation": 0.0,
       "proj_rank": 4
     },
@@ -89,8 +89,8 @@
       "rank_p10": 3,
       "rank_p90": 10,
       "p_title": 0.6,
-      "p_top4": 29.9,
-      "p_top6": 59.6,
+      "p_top4": 29.6,
+      "p_top6": 59.2,
       "p_relegation": 0.0,
       "proj_rank": 5
     },
@@ -106,9 +106,9 @@
       "points": 25,
       "rank_p10": 3,
       "rank_p90": 10,
-      "p_title": 0.5,
-      "p_top4": 26.4,
-      "p_top6": 55.5,
+      "p_title": 0.6,
+      "p_top4": 25.1,
+      "p_top6": 53.9,
       "p_relegation": 0.0,
       "proj_rank": 6
     },
@@ -125,9 +125,9 @@
       "rank_p10": 4,
       "rank_p90": 12,
       "p_title": 0.1,
-      "p_top4": 11.0,
-      "p_top6": 31.4,
-      "p_relegation": 0.0,
+      "p_top4": 11.4,
+      "p_top6": 31.7,
+      "p_relegation": 0.1,
       "proj_rank": 7
     },
     {
@@ -143,8 +143,8 @@
       "rank_p10": 5,
       "rank_p90": 12,
       "p_title": 0.1,
-      "p_top4": 9.7,
-      "p_top6": 28.3,
+      "p_top4": 10.0,
+      "p_top6": 29.1,
       "p_relegation": 0.0,
       "proj_rank": 8
     },
@@ -161,9 +161,9 @@
       "rank_p10": 5,
       "rank_p90": 12,
       "p_title": 0.1,
-      "p_top4": 8.5,
-      "p_top6": 26.5,
-      "p_relegation": 0.1,
+      "p_top4": 9.0,
+      "p_top6": 27.3,
+      "p_relegation": 0.0,
       "proj_rank": 9
     },
     {
@@ -178,9 +178,9 @@
       "points": 23,
       "rank_p10": 5,
       "rank_p90": 12,
-      "p_title": 0.0,
-      "p_top4": 7.5,
-      "p_top6": 23.2,
+      "p_title": 0.1,
+      "p_top4": 7.2,
+      "p_top6": 22.8,
       "p_relegation": 0.1,
       "proj_rank": 10
     },
@@ -197,8 +197,8 @@
       "rank_p10": 7,
       "rank_p90": 14,
       "p_title": 0.0,
-      "p_top4": 2.1,
-      "p_top6": 9.8,
+      "p_top4": 2.5,
+      "p_top6": 9.7,
       "p_relegation": 0.4,
       "proj_rank": 11
     },
@@ -216,8 +216,8 @@
       "rank_p90": 15,
       "p_title": 0.0,
       "p_top4": 0.4,
-      "p_top6": 2.3,
-      "p_relegation": 2.4,
+      "p_top6": 2.4,
+      "p_relegation": 2.2,
       "proj_rank": 12
     },
     {
@@ -233,9 +233,9 @@
       "rank_p10": 9,
       "rank_p90": 16,
       "p_title": 0.0,
-      "p_top4": 0.3,
+      "p_top4": 0.2,
       "p_top6": 2.1,
-      "p_relegation": 2.7,
+      "p_relegation": 2.9,
       "proj_rank": 13
     },
     {
@@ -251,28 +251,10 @@
       "rank_p10": 11,
       "rank_p90": 17,
       "p_title": 0.0,
-      "p_top4": 0.0,
-      "p_top6": 0.3,
-      "p_relegation": 9.8,
+      "p_top4": 0.1,
+      "p_top6": 0.4,
+      "p_relegation": 9.2,
       "proj_rank": 14
-    },
-    {
-      "team": "Sunderland",
-      "played": 16,
-      "won": 3,
-      "drawn": 5,
-      "lost": 8,
-      "gf": 14,
-      "ga": 25,
-      "gd": -11,
-      "points": 14,
-      "rank_p10": 13,
-      "rank_p90": 19,
-      "p_title": 0.0,
-      "p_top4": 0.0,
-      "p_top6": 0.0,
-      "p_relegation": 36.5,
-      "proj_rank": 15
     },
     {
       "team": "Coventry City",
@@ -289,7 +271,25 @@
       "p_title": 0.0,
       "p_top4": 0.0,
       "p_top6": 0.0,
-      "p_relegation": 36.3,
+      "p_relegation": 36.5,
+      "proj_rank": 15
+    },
+    {
+      "team": "Sunderland",
+      "played": 16,
+      "won": 3,
+      "drawn": 5,
+      "lost": 8,
+      "gf": 14,
+      "ga": 25,
+      "gd": -11,
+      "points": 14,
+      "rank_p10": 13,
+      "rank_p90": 19,
+      "p_title": 0.0,
+      "p_top4": 0.0,
+      "p_top6": 0.1,
+      "p_relegation": 36.6,
       "proj_rank": 16
     },
     {
@@ -306,8 +306,8 @@
       "rank_p90": 20,
       "p_title": 0.0,
       "p_top4": 0.0,
-      "p_top6": 0.1,
-      "p_relegation": 39.4,
+      "p_top6": 0.0,
+      "p_relegation": 39.7,
       "proj_rank": 17
     },
     {
@@ -325,7 +325,7 @@
       "p_title": 0.0,
       "p_top4": 0.0,
       "p_top6": 0.0,
-      "p_relegation": 50.3,
+      "p_relegation": 48.8,
       "proj_rank": 18
     },
     {
@@ -343,7 +343,7 @@
       "p_title": 0.0,
       "p_top4": 0.0,
       "p_top6": 0.0,
-      "p_relegation": 59.4,
+      "p_relegation": 59.9,
       "proj_rank": 19
     },
     {
@@ -361,7 +361,7 @@
       "p_title": 0.0,
       "p_top4": 0.0,
       "p_top6": 0.0,
-      "p_relegation": 62.8,
+      "p_relegation": 63.5,
       "proj_rank": 20
     }
   ]

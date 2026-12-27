@@ -26,7 +26,7 @@ blend α(n) = 0.85 × (1 − e^{−n/5})
 | 10 | 34% | Current season takes over |
 | 38 | ~15% | Pedigree residual only |
 
-Monte Carlo simulation (10,000 runs) produces a full probability distribution over final standings.
+Monte Carlo simulation (10,000 runs) produces a full probability distribution over final standings. Projected points are the mean final points across simulations, including points already earned; projected rank is retained separately. Click a table header to sort.
 
 ## Usage
 
@@ -80,6 +80,8 @@ that week's snapshot is missed rather than being backdated. Existing snapshots
 are never overwritten by a rerun; manual refreshes update only the current forecast.
 Archive files and the index are committed with the live forecast and served by
 GitHub Pages.
+Forecasts generated before projected points were added show a dash for that
+column; historical points are not reconstructed.
 
 ## Data sources
 

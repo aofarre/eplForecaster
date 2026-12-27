@@ -196,7 +196,7 @@ def evaluate_season(
         if not blended:
             continue
 
-        team_list, ranks_arr = _simulate(
+        team_list, ranks_arr, _ = _simulate(
             blended, played_up_to, sim_remaining, home_adv, n_simulations
         )
         median_ranks = {t: float(np.median(ranks_arr[:, i]))

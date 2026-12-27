@@ -122,6 +122,7 @@ class ForecastResult:
     matchdays_played: float = 0.0
     blend_alpha_used: float = 0.0
     simulated_ranks: np.ndarray = field(default_factory=lambda: np.empty((0, 0)))
+    simulated_points: np.ndarray = field(default_factory=lambda: np.empty((0, 0)))
 
     def summary(self):
         rows = []
@@ -130,6 +131,7 @@ class ForecastResult:
             rows.append({
                 "team":         team,
                 "median_rank":  float(np.median(ranks)),
+                "mean_points":  float(np.mean(self.simulated_points[:, i])),
                 "p10_rank":     float(np.percentile(ranks, 10)),
                 "p90_rank":     float(np.percentile(ranks, 90)),
                 "p_title":      float(np.mean(ranks == 1)),
@@ -147,11 +149,12 @@ class ForecastResult:
         else:
             print(f"\n  Season {self.season}  |  Pre-season forecast  |  100% prior")
 
-        print(f"\n{'Team':<28} {'Med':>4} {'P10':>4} {'P90':>4}"
+        print(f"\n{'Team':<28} {'Med':>4} {'Pts':>5} {'P10':>4} {'P90':>4}"
               f" {'Title%':>7} {'Top4%':>6} {'Rel%':>5}")
-        print("-" * 63)
+        print("-" * 69)
         for r in self.summary():
             print(f"{r['team']:<28} {r['median_rank']:>4.0f}"
+                  f" {r['mean_points']:>5.1f}"
                   f" {r['p10_rank']:>4.0f} {r['p90_rank']:>4.0f}"
                   f" {r['p_title']*100:>6.1f}%"
                   f" {r['p_top4']*100:>5.1f}%"
@@ -192,6 +195,7 @@ class ForecastResult:
                 "gd":           s.get("gd"),
                 "points":       s.get("points"),
                 # Forecast (proj_rank assigned after dedup below)
+                "proj_points":  round(r["mean_points"], 1),
                 "_mean_rank":   float(np.mean(self.simulated_ranks[:, team_idx])),
                 "_points":      s.get("points") or 0,
                 "rank_p10":     round(r["p10_rank"]),
@@ -381,7 +385,7 @@ def _time_weights(matches, xi):
 
 def _simulate(team_params, played_matches, remaining_matches,
               home_advantage=HOME_ADVANTAGE_INIT, n_simulations=10_000):
-    """Simulate remaining fixtures; return (team_list, ranks_array)."""
+    """Simulate remaining fixtures; return teams, final ranks and final points."""
     teams = sorted(team_params.keys())
     ti = {t: i for i, t in enumerate(teams)}
     n  = len(teams)
@@ -408,6 +412,7 @@ def _simulate(team_params, played_matches, remaining_matches,
 
     rng = np.random.default_rng()
     all_ranks = np.empty((n_simulations, n), int)
+    all_points = np.empty((n_simulations, n), int)
 
     for sim in range(n_simulations):
         pts = base_pts.copy(); gd = base_gd.copy(); gf = base_gf.copy()
@@ -422,8 +427,9 @@ def _simulate(team_params, played_matches, remaining_matches,
         ranks = np.empty(n, int)
         for rank, idx in enumerate(order, 1): ranks[idx] = rank
         all_ranks[sim] = ranks
+        all_points[sim] = pts
 
-    return teams, all_ranks
+    return teams, all_ranks, all_points
 
 
 # -- Pre-season forecaster ----------------------------------------------------
@@ -537,9 +543,9 @@ class PreSeasonForecaster:
         if not self.team_params: self.fit()
         all_t = sorted(self.team_params)
         remaining = [{"home_team": h, "away_team": a} for h in all_t for a in all_t if h != a]
-        teams, ranks = _simulate(self.team_params, [], remaining,
+        teams, ranks, points = _simulate(self.team_params, [], remaining,
                                   self.home_advantage, n_simulations)
-        return ForecastResult(self.season, teams, 0, 0, ranks)
+        return ForecastResult(self.season, teams, 0, 0, ranks, points)
 
 
 # -- In-season (blended) forecaster -------------------------------------------
@@ -650,9 +656,9 @@ class InSeasonForecaster:
 
     def predict(self, n_simulations=10_000):
         if not self.blended_params: self.fit()
-        teams, ranks = _simulate(self.blended_params, self._played, self._remaining,
+        teams, ranks, points = _simulate(self.blended_params, self._played, self._remaining,
                                   self.blended_home_adv, n_simulations)
-        return ForecastResult(self.season, teams, self.matchdays_played, self.alpha, ranks)
+        return ForecastResult(self.season, teams, self.matchdays_played, self.alpha, ranks, points)
 
 
 # Alias for backward compatibility

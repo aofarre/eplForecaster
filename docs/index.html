@@ -239,6 +239,7 @@
         <th class="sortable" data-col="gd"      data-type="num" title="Goal difference">GD</th>
         <th class="sortable" data-col="points"  data-type="num" title="Points">Pts</th>
         <th class="sortable sort-asc" data-col="proj_rank" data-type="num" title="Projected final rank">Proj rank</th>
+        <th class="sortable" data-col="proj_points" data-type="num" title="Mean final points across season simulations">Proj pts</th>
         <th title="80% confidence interval on final rank">Rank range</th>
         <th class="sortable" data-col="p_title"      data-type="num" title="Probability of winning the title">Title</th>
         <th class="sortable" data-col="p_top4"        data-type="num" title="Probability of finishing top 4 (Champions League)">Top 4</th>
@@ -345,6 +346,7 @@ function renderTable() {
       <td>${fmtGD(t.gd)}</td>
       <td><strong>${fmt(t.points, 0)}</strong></td>
       <td><strong>${t.proj_rank}</strong></td>
+      <td><strong>${t.proj_points == null ? "–" : t.proj_points.toFixed(1)}</strong></td>
       <td class="rank-range">${t.rank_p10}–${t.rank_p90}</td>
       <td>${probBar(t.p_title,      "z-ucl")}</td>
       <td>${probBar(t.p_top4,       "z-ucl")}</td>

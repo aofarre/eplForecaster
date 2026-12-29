@@ -1,5 +1,12 @@
 [
   {
+    "path": "snapshots/2026-12-28.json",
+    "scheduled_at": "2026-12-28T18:00:00-05:00",
+    "captured_at": "2026-12-29T04:34:19.504403Z",
+    "season": "2026/27",
+    "updated_at": "2026-12-29T04:34:19Z"
+  },
+  {
     "path": "snapshots/2026-12-21.json",
     "scheduled_at": "2026-12-21T18:00:00-05:00",
     "captured_at": "2026-12-22T03:41:22.201400Z",
